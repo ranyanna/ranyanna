@@ -7,7 +7,7 @@
 <table>
   <tr>
     <td width="40%" align="center">
-      <img src="./eu.jpg" width="260px" alt="Gato e um teclado" />
+      <img src="./eu.png" width="260px" alt="Gato e um teclado" />
     </td>
     <td width="60%" valign="middle">
       <h3>🤎 Sobre mim</h3>
