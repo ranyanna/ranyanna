@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./eu.gif" width="260px" alt="Gato e um teclado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=DDB892&center=true&vCenter=true&width=620&lines=Ol%C3%A1%2C+eu+sou+a+Ranyanna+Ayala+%E2%98%95;Estudante+de+Engenharia+de+Software;Desenvolvedora+Full+Stack+em+forma%C3%A7%C3%A3o" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -7,7 +7,7 @@
 <table>
   <tr>
     <td width="40%" align="center">
-      <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/programming.gif" width="260px" alt="Cozy Coding Setup" />
+      <img src="./eu.jpg" width="260px" alt="Gato e um teclado" />
     </td>
     <td width="60%" valign="middle">
       <h3>🤎 Sobre mim</h3>
